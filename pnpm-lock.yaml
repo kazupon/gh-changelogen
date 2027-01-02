@@ -18,15 +18,15 @@ importers:
   .:
     dependencies:
       gunshi:
-        specifier: ^0.37.1
-        version: 0.37.1
+        specifier: ^1.0.0
+        version: 1.0.1
       semver:
         specifier: ^7.8.5
         version: 7.8.5
     devDependencies:
       '@gunshi/docs':
-        specifier: ^0.37.1
-        version: 0.37.1
+        specifier: ^1.0.0
+        version: 1.0.1
       '@kazupon/vp-config':
         specifier: ^0.5.1
         version: 0.5.1(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(vite-plus@0.3.3(@types/node@24.13.3)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.0))
@@ -56,9 +56,6 @@ importers:
         version: 0.3.3(@types/node@24.13.3)(jiti@2.7.0)(typescript@6.0.3)(yaml@2.9.0)
 
 packages:
-
-  '@antfu/install-pkg@1.1.0':
-    resolution: {integrity: sha512-MGQsmw10ZyI+EJo45CdSER4zEb+p31LpDAFp2Z3gkSd1yqVZGi0Ebx++YTEMonJy4oChEMLsxZ64j8FH6sSqtQ==}
 
   '@babel/code-frame@7.29.7':
     resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
@@ -130,9 +127,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@gunshi/docs@0.37.1':
-    resolution: {integrity: sha512-LcLL1ekr8T9177bnEuz7n3f6qeEsupfyVBGSyznQIEKvEFhLleRQeKmA0J/f7EZnMw0aPpafB+Ji5BmDaJ6roQ==}
-    hasBin: true
+  '@gunshi/docs@1.0.1':
+    resolution: {integrity: sha512-s0Lr2zQpwsKuY8gC9bVlfxAmSduz46GtQtQExWU2v6ddV5xLINeXgba2p4mjr68DnEaiYv6Jr7gLWMlvMZBi3A==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1348,8 +1344,8 @@ packages:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
 
-  gunshi@0.37.1:
-    resolution: {integrity: sha512-C3t35z65PQpAHay/gzEu4J/7SNWXn2NhfC4RfZQPxyOqkPfDTizthxCPoSU48OazoVherCuCpFDKI1qcY425Gw==}
+  gunshi@1.0.1:
+    resolution: {integrity: sha512-6T4IJIERkkuSDcvNsIAKOzj1KMBzHnFrc1AINUd3dgWb4PP/QbfAIsI12Gcj9WX4SV6QKtBzFy7e6ybE6P+rLQ==}
     engines: {node: '>= 22'}
 
   has-flag@4.0.0:
@@ -2035,11 +2031,6 @@ packages:
 
 snapshots:
 
-  '@antfu/install-pkg@1.1.0':
-    dependencies:
-      package-manager-detector: 1.8.0
-      tinyexec: 1.2.4
-
   '@babel/code-frame@7.29.7':
     dependencies:
       '@babel/helper-validator-identifier': 7.29.7
@@ -2124,10 +2115,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@gunshi/docs@0.37.1':
-    dependencies:
-      '@antfu/install-pkg': 1.1.0
-      tinyexec: 1.2.4
+  '@gunshi/docs@1.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -2968,7 +2956,7 @@ snapshots:
 
   globals@14.0.0: {}
 
-  gunshi@0.37.1: {}
+  gunshi@1.0.1: {}
 
   has-flag@4.0.0: {}
 
