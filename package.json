@@ -55,11 +55,11 @@
     "prepare": "vp config --no-agent"
   },
   "dependencies": {
-    "gunshi": "^0.37.1",
+    "gunshi": "^1.0.0",
     "semver": "^7.8.5"
   },
   "devDependencies": {
-    "@gunshi/docs": "^0.37.1",
+    "@gunshi/docs": "^1.0.0",
     "@kazupon/vp-config": "^0.5.1",
     "@types/node": "^24.13.3",
     "@types/semver": "^7.7.1",
